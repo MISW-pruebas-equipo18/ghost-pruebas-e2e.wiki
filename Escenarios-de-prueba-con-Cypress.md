@@ -109,10 +109,10 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 13
 
-| Característica​ | |
+| Característica​ | Inicio de sesión |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para asegurar el ingreso a la aplicación como Staff quiero asegurar la aplicación de restricciones respecto al ingreso de credenciales para entrar a Ghost |
+|  | DADO que se debe garantizar el acceso mediante usuario y contraseña válidos, CUANDO un usuario requiera ingresar a la aplicación con credenciales incorrectas o mediante campos vacios ENTONCES se debe restringir su ingreso hasta que suministre la información correcta |
 
 ### escenario 14
 
