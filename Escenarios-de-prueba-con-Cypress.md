@@ -26,10 +26,10 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 1
 
-| Característica​ | Pagar por un pedido |
+| Característica​ |  |
 |---|---|
-| Escenario | Para comprar un producto como cliente del banco quiero pagar por un pedido con éxito |
-|  | Dado que el usuario tiene un producto en el carrito Cuando el usuario quiere pagar y tiene saldo en la tarjeta Entonces el pedido debe pagarse correctamente y mostrar un aviso de confirmación |
+| Escenario |  |
+|  |  |
 
 ### escenario 2
 
@@ -95,17 +95,17 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 11
 
-| Característica​ | |
+| Característica​ | editar una página |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar mis contenidos ​Como​ usuario registrado Quiero editar una página del blog  |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y seleccione una página en la opción editar y modifique el contenido de sus párrafos y confirme la actualización Entonces la página se visualice con el ajuste realizado  |
 
 ### escenario 12
 
-| Característica​ | |
+| Característica​ | des-publicar una página |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar mis contenidos ​Como​ usuario registrado Quiero des-publicar una página con éxito |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages y seleccione una página en la lista y oprima el botón de unpublish y confirme la operación Entonces la página se encuentre en estado borrador  |
 
 ### escenario 13
 
