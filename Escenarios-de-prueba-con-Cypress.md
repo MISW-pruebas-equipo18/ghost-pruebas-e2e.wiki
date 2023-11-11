@@ -61,24 +61,24 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 6
 
-| Característica​ | |
+| Característica​ | editar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar la forma de organizar mis contenidos ​Como​ usuario registrado Quiero editar una etiqueta del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags y seleccione una etiqueta del listado y modifique su nombre, descripción o color y confirme la actualización Entonces la etiqueta se visualice con los cambios realizados en el listado de etiquetas |
 
 ### escenario 7
 
-| Característica​ | |
+| Característica​ | eliminar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar la forma de organizar mis contenidos ​Como​ usuario registrado Quiero eliminar una etiqueta del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags y seleccione una etiqueta del listado y elimine la etiqueta Entonces la etiqueta no se visualice en el listado |
 
 ### escenario 8
 
-| Característica​ | |
+| Característica​ | asignar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para organizar mis contenidos en el blog ​Como​ usuario registrado Quiero asignar una etiqueta a una página del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias paginas y etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages edite una pagina para agregar un tag y seleccione el botón update Entonces en el listado de tags se aumente el número de post en uno. |
 
 ### escenario 9
 
