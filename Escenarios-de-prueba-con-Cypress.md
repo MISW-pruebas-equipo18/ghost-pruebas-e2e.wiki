@@ -88,10 +88,10 @@ Listado de escenarios realizados con Cypress
 |  | Dado que el usuario está registrado en ghost Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y asigne un titulo, escriba un parrafo y confirme que ha finalizado la edición de la nueva página Entonces se pueda visualizar una nueva página en el blog |
 ### escenario 10
 
-| Característica​ | |
+| Característica​ | listar las páginas |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para organizar mis contenidos ​Como​ usuario registrado Quiero listar las páginas del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y seleccione el tipo de ordenamiento de las pages por la más nuevo, la más antigua Entonces el listado de páginas se pueda visualizar según el tipo de ordenamiento |
 
 ### escenario 11
 
