@@ -109,31 +109,31 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 13
 
-| Característica​ | Inicio de sesión |
+| Característica​ | Inicio de sesión datos incorrectos |
 |---|---|
-| Escenario | Para asegurar el ingreso a la aplicación, como Staff quiero asegurar la aplicación de restricciones respecto al ingreso de credenciales de autenticación en Ghost |
+| Escenario | Para asegurar el ingreso a la aplicación, como Staff quiero asegurar la existencia de restricciones para el ingreso de credenciales de autenticación en Ghost |
 |  | DADO que se debe garantizar el acceso mediante usuario y contraseña válidos, CUANDO un usuario requiera ingresar a la aplicación con credenciales incorrectas o mediante campos vacios ENTONCES se debe restringir su ingreso hasta que suministre la información correcta |
 
 ### escenario 14
 
-| Característica​ | |
+| Característica​ | Cambio de contraseña |
 |---|---|
 | Escenario | Para garantizar el acceso al sistema, como Staff quiero verificar el ingreso al sistema mediante el uso de credenciales actualizadas  |
 |  | DADO que se debe garantizar mecanismos de seguridad para ingreso a Ghost, CUANDO un usuario realice cambio de contraseña ENTONCES se permitir el ingreso a la aplicación únicamente con la nueva contraseña |
 
 ### escenario 15
 
-| Característica​ | |
+| Característica​ | Cambio de contraseña, datos incorrectos |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para fortalecer la seguridad de la aplicación, como Staff quiero verificar que de no poder realizar el cambio de la contraseña, se pueda seguir ingresando bajo la misma definida para asegurar el acceso al sistema |
+|  | DADO que es posible no saber la contraseña de un usuario para ingresar a GHOST, CUANDO un usuario haya ingresado al sistema debe restringir cambios de contraseña ENTONCES el usuario debería seguir ingrasando con su contraseña actual |
 
 ### escenario 16
 
-| Característica​ | |
+| Característica​ | Cambio nombre o Alias del Staff |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para permitir la personalización de la aplicación, como Staff quiero poder realizar el cambio del nombre asociado al usuario Staff adminitrador |
+|  | DADO que es posible realizar el cambio en información básica del administrador, CUANDO realice un cambio del nombre completo, ENTONCES el cambio debe reflejarse de manera inmediata |
 
 ### escenario 17
 
