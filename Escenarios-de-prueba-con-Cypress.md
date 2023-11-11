@@ -1,0 +1,167 @@
+* [Escenarios](#Escenarios)
+    * [Escenario 1](#escenario-1)
+    * [Escenario 2](#escenario-2)
+    * [Escenario 3](#escenario-3)
+    * [Escenario 4](#escenario-4)
+    * [Escenario 5](#escenario-5)
+    * [Escenario 6](#escenario-6)
+    * [Escenario 7](#escenario-7)
+    * [Escenario 8](#escenario-8)
+    * [Escenario 9](#escenario-9)
+    * [Escenario 10](#escenario-10)
+    * [Escenario 11](#escenario-11)
+    * [Escenario 12](#escenario-12)
+    * [Escenario 13](#escenario-13)
+    * [Escenario 14](#escenario-14)
+    * [Escenario 15](#escenario-15)
+    * [Escenario 16](#escenario-16)
+    * [Escenario 17](#escenario-17)
+    * [Escenario 18](#escenario-18)
+    * [Escenario 19](#escenario-19)
+    * [Escenario 20](#escenario-20)
+
+## Escenarios
+
+Listado de escenarios realizados con Cypress
+
+### escenario 1
+
+| Característica​ | Pagar por un pedido |
+|---|---|
+| Escenario | Para comprar un producto como cliente del banco quiero pagar por un pedido con éxito |
+|  | Dado que el usuario tiene un producto en el carrito Cuando el usuario quiere pagar y tiene saldo en la tarjeta Entonces el pedido debe pagarse correctamente y mostrar un aviso de confirmación |
+
+### escenario 2
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 3
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 4
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 5
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 6
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 7
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 8
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 9
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 10
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 11
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 12
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 13
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 14
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 15
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 16
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 17
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 18
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+
+### escenario 19
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
+### escenario 20
+
+| Característica​ | |
+|---|---|
+| Escenario |  |
+|  |  |
+
