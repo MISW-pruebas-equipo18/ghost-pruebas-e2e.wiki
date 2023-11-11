@@ -98,7 +98,7 @@ Listado de escenarios realizados con Cypress
 | Característica​ | editar una página |
 |---|---|
 | Escenario | Para actualizar mis contenidos ​Como​ usuario registrado Quiero editar una página del blog  |
-|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y seleccione una página en la opción editar y modifique el contenido de sus párrafos y confirme la actualización Entonces la página se visualice con el ajuste realizado  |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages y seleccione una página en la opción editar y modifique el contenido de sus párrafos y confirme la actualización Entonces la página se visualice con el ajuste realizado  |
 
 ### escenario 12
 
