@@ -54,59 +54,58 @@ Listado de escenarios realizados con Kraken
 
 ### escenario 5
 
-| Característica​ | |
+| Característica​ | Crear un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para difundir mis contenidos ​Como​ usuario registrado Quiero crear etiquetas con éxito |
+|  | Dado que el usuario está registrado en ghost Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags opción new tag y asigne un nombre, escriba una descripción y un color y salve los cambios del nueva tag Entonces se pueda visualizar en la lista de tags |
 
 ### escenario 6
 
-| Característica​ | |
+| Característica​ | editar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar la forma de organizar mis contenidos ​Como​ usuario registrado Quiero editar una etiqueta del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags y seleccione una etiqueta del listado y modifique su nombre, descripción o color y confirme la actualización Entonces la etiqueta se visualice con los cambios realizados en el listado de etiquetas |
 
 ### escenario 7
 
-| Característica​ | |
+| Característica​ | eliminar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar la forma de organizar mis contenidos ​Como​ usuario registrado Quiero eliminar una etiqueta del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags y seleccione una etiqueta del listado y elimine la etiqueta Entonces la etiqueta no se visualice en el listado |
 
 ### escenario 8
 
-| Característica​ | |
+| Característica​ | asignar un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para organizar mis contenidos en el blog ​Como​ usuario registrado Quiero asignar una etiqueta a una página del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias paginas y etiquetas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages edite una pagina para agregar un tag y seleccione el botón update Entonces en el listado de tags se aumente el número de post en uno. |
 
 ### escenario 9
 
-| Característica​ | |
+| Característica​ | publicar una página |
 |---|---|
-| Escenario |  |
-|  |  |
-
+| Escenario | Para difundir mis contenidos ​Como​ usuario registrado Quiero publicar una página con éxito |
+|  | Dado que el usuario está registrado en ghost Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y asigne un titulo, escriba un parrafo y confirme que ha finalizado la edición de la nueva página Entonces se pueda visualizar una nueva página en el blog |
 ### escenario 10
 
-| Característica​ | |
+| Característica​ | listar las páginas |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para organizar mis contenidos ​Como​ usuario registrado Quiero listar las páginas del blog |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y seleccione el tipo de ordenamiento de las pages por la más nuevo, la más antigua Entonces el listado de páginas se pueda visualizar según el tipo de ordenamiento |
 
 ### escenario 11
 
-| Característica​ | |
+| Característica​ | editar una página |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar mis contenidos ​Como​ usuario registrado Quiero editar una página del blog  |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages y seleccione una página en la opción editar y modifique el contenido de sus párrafos y confirme la actualización Entonces la página se visualice con el ajuste realizado  |
 
 ### escenario 12
 
-| Característica​ | |
+| Característica​ | des-publicar una página |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para actualizar mis contenidos ​Como​ usuario registrado Quiero des-publicar una página con éxito |
+|  | Dado que el usuario está registrado en ghost y tiene varias páginas creadas Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages y seleccione una página en la lista y oprima el botón de unpublish y confirme la operación Entonces la página se encuentre en estado borrador  |
 
 ### escenario 13
 
