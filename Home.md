@@ -1,0 +1,8 @@
+## Contenido
+
+1. Funcionalidades
+2. Escenarios de prueba con Kraken
+3. Escenarios de prueba con Cypress 
+4. Pros y Contras de usar Kraken
+5. Pros y Contras de usar Cypress
+
