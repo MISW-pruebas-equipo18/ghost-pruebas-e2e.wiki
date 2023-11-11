@@ -54,10 +54,10 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 5
 
-| Característica​ | |
+| Característica​ | Crear un tag |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para difundir mis contenidos ​Como​ usuario registrado Quiero crear etiquetas con éxito |
+|  | Dado que el usuario está registrado en ghost Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad tags opción new tag y asigne un nombre, escriba una descripción y un color y salve los cambios del nueva tag Entonces se pueda visualizar en la lista de tags |
 
 ### escenario 6
 
