@@ -82,11 +82,10 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 9
 
-| Característica​ | |
+| Característica​ | publicar una página |
 |---|---|
-| Escenario |  |
-|  |  |
-
+| Escenario | Para difundir mis contenidos ​Como​ usuario registrado Quiero publicar una página con éxito |
+|  | Dado que el usuario está registrado en ghost Cuando realice la validación correcta de usuario y clave y ingrese a la funcionalidad pages opción new pages y asigne un titulo, escriba un parrafo y confirme que ha finalizado la edición de la nueva página Entonces se pueda visualizar una nueva página en el blog |
 ### escenario 10
 
 | Característica​ | |
