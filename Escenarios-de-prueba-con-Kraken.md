@@ -137,34 +137,29 @@ Listado de escenarios realizados con Kraken
 
 ### escenario 17
 
-| Característica​ | |
+| Característica​ | Agregar un nuevo miembro |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para permitir agregar un nuevo miembro, como administrador quiero poder un nuevo miembro a la plataforma |
+|  | DADO un explorador que se ubique en la pagina de miembros, CUANDO agregue un nuevo miembro, ENTONCES el nuevo usuario debe aparecer en el dashboard de miembros |
 
 ### escenario 18
 
-| Característica​ | |
+| Característica​ | Editar un miembro, dato de correo |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para cambiar la info de un miembro, como administrador quiero poder editar la informacion de nombre de ese miembro |
+|  | DADO un explorador que se ubique en la pagina de miembros, CUANDO edite la informacion de correo de un miembro, ENTONCES el nuevo usuario debe aparecer en el dashboard de miembros con el nuevo correo |
 
 
 ### escenario 19
 
-| Característica​ | |
+| Característica​ |Staff, invitar un miembro al staff |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Para incrementar los miembros del staff, como administrador quiero poder invitar un nuevo miembro |
+|  | DADO un explorador que se ubique en la pagina de staff, CUANDO le de click al boton de invitar miembros, ENTONCES debo poder llenar el campo de correo de ese nuevo miembro del staff en una nueva ventana |
 
 ### escenario 20
 
-| Característica​ | |
+| Característica​ |Staff, desactivar los comentarios en la sección de notificaciones de correo del profile del owner |
 |---|---|
-| Escenario |  |
-|  |  |
-
-
-
-
-
+| Escenario | Para poder tener opciones de modificacion, como administrador quiero poder desactivar los comments en la seccion de notificaciones de un usuario con rol owner |
+|  | DADO un explorador que se ubique en la pagina de staff, CUANDO le de click al boton de view profile de un owner, ENTONCES debo poder visualizar el profile y desactivar las notificaciones de comentarios |
