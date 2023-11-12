@@ -160,9 +160,9 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 20
 
-| Característica​ |Staff, desactivar los comentarios en la sección de notificaciones de correo del profile del owner |
+| Característica​ |Staff, los comentarios deberian estar activos en la sección de notificaciones de correo del profile del owner |
 |---|---|
-| Escenario | Para poder tener opciones de modificacion, como administrador quiero poder desactivar los comments en la seccion de notificaciones de un usuario con rol owner |
-|  | DADO un explorador que se ubique en la pagina de staff, CUANDO le de click al boton de view profile de un owner, ENTONCES debo poder visualizar el profile y desactivar las notificaciones de comentarios |
+| Escenario | Para poder tener opciones de notificacion de comentarios, como administrador quiero poder tener activo los comments en la seccion de notificaciones de un usuario con rol owner |
+|  | DADO un explorador que se ubique en la pagina de staff, CUANDO le de click al boton de view profile de un owner, ENTONCES debo poder visualizar el profile y ver activo las notificaciones de comentarios |
 
 
