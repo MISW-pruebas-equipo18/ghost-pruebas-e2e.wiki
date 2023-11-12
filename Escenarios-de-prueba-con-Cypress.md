@@ -30,7 +30,7 @@ Listado de escenarios realizados con Cypress
 | Característica​ | Publicar y editar un Post |
 |---|---|
 | Escenario | Publicar y Editar un Post con Campos Inválidos |
-|  | Deseo publicar un nuevo Post y luego editar sus detalles, pero esta vez introduciendo información incorrecta en algunos campos. Al guardar los cambios, espero recibir notificaciones de errores y que los cambios no se apliquen hasta que corrija los campos. Después, quiero agregar los datos válidos y asegurarme de que las modificaciones se hayan aplicado correctamente. |
+|  | Deseo publicar un nuevo Post pero introduciendo información incorrecta, es decir campos vacios. Después, quiero agregar los datos válidos y asegurarme de que las modificaciones se hayan aplicado correctamente. |
 
 ### escenario 2
 
