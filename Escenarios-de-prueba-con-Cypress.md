@@ -27,31 +27,31 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 1
 
-| Característica​ |  |
+| Característica​ | Publicar y editar un Post |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Publicar y Editar un Post con Campos Inválidos |
+|  | Deseo publicar un nuevo Post y luego editar sus detalles, pero esta vez introduciendo información incorrecta en algunos campos. Al guardar los cambios, espero recibir notificaciones de errores y que los cambios no se apliquen hasta que corrija los campos. Después, quiero agregar los datos válidos y asegurarme de que las modificaciones se hayan aplicado correctamente. |
 
 ### escenario 2
 
-| Característica​ | |
+| Característica​ | Publicar, Editar, y Borrar un Post |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Publicar, Editar, y Borrar un Post |
+|  | Como usuario, quiero publicar un nuevo Post, editarlo para introducir cambios, y luego borrarlo. Al eliminarlo, espero que el Post ya no exista en el sistema y que se refleje en el listado de Posts. |
 
 ### escenario 3
 
-| Característica​ | |
+| Característica​ | Crear un post, editarlo y publicarlo |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Crear un Post, Mantenerlo como Draft, Editar y Publicar |
+|  | Deseo comenzar a crear un nuevo Post y guardarlo como borrador para asegurarme de que no esté público. Luego, quiero editarlo y publicarlo, verificando que ahora sí sea visible para todos los usuarios. |
 
 ### escenario 4
 
-| Característica​ | |
+| Característica​ | Listar Posts |
 |---|---|
-| Escenario |  |
-|  |  |
+| Escenario | Verificar el Listado de Posts Inicial |
+|  | Como usuario, quiero verificar el listado de Posts inicial para asegurarme de que no haya cambios. Después, planeo crear un nuevo Post y comprobar que el listado se actualice correctamente. Al borrar un Post, espero que el listado se ajuste en consecuencia, confirmando que la eliminación fue exitosa. |
 
 ### escenario 5
 
