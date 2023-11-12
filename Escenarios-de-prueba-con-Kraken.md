@@ -40,7 +40,7 @@ Listado de escenarios realizados con Kraken
 
 ### escenario 3
 
-| Característica​ | Crear un post, editarlo y publicarlo |
+| Característica​ | Crear un post como borrador, editarlo y publicarlo |
 |---|---|
 | Escenario | Crear un Post, Mantenerlo como Draft, Editar y Publicar |
 |  | Deseo comenzar a crear un nuevo Post y guardarlo como borrador para asegurarme de que no esté público. Luego, quiero editarlo y publicarlo, verificando que ahora sí sea visible para todos los usuarios. |
