@@ -1,4 +1,4 @@
-**Pros
+## Pros
 
 1. No es necesario instalar dependencias adicionales, ya que los casos de prueba se ejecutan directamente en el navegador.
 2. Cypress es utilizado tanto por desarrolladores como por QA porque JavaScript es un lenguaje de programación front-end muy popular.
@@ -8,7 +8,7 @@
 6. Soporta múltiples navegadores como Chrome, Edge, electron Firefox, etc.
 7. Cypress tiene un tiempo de espera automático dentro de su código para esperar los elementos. Espera a que un elemento específico se cargue y esté listo antes de realizar cualquier acción.
 
-**Contras
+## Contras
 
 1. Se requieren algunos plugins adicionales de terceros para acceder a algunas funciones importantes como XPath, informes, etc...
 2. Sólo soporta Javascript para la creación/ejecución de casos de prueba, no hay soporte multi-idioma.
