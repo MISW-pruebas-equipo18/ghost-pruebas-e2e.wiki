@@ -16,3 +16,4 @@
 1. Se requieren algunos plugins adicionales de terceros para acceder a algunas funciones importantes como XPath, informes, etc...
 2. Sólo soporta Javascript para la creación/ejecución de casos de prueba, no hay soporte multi-idioma.
 3. Es necesaria la curva de aprendizaje para poder programar pruebas de manera correcta.
+4. Se debe tener un tiempo amplio para la ejecución de las pruebas
