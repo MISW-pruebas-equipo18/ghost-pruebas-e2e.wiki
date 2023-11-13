@@ -8,6 +8,6 @@
 
 * Contras
 
-1. Tiene dependencias en a pesar de ser un proceso sencillo en su instalación presenta problemas al ejecutar. 
+1. Tiene dependencias en a pesar de ser un proceso sencillo en su instalación presenta problemas al ejecutar. Lo que dificulta tener un arranque en el momento de implementar la solución 
 2. Hay poca documentación que dificultad resolver dudas rápidamente
   
