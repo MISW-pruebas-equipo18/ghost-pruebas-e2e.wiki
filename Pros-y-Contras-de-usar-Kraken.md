@@ -7,6 +7,7 @@
 5. La documentación que se realiza en el proceso BDD es una documentación en constante evolución y se desarrolla; un excelente insumo para conocer la aplicación 
 6. Permite un buen manejo en los tiempos de espera de carga para el renderizado de los elementos HTML, lo cual facilita implementar escenarios diversos y/o inestables 
 5. Kraken elabora reportes detalles con el paso a paso de la ejecución de los escenarios de pruebas 
+6. Kraken permite una automatización de pruebas de extremo a extremo con proyectos que son fáciles de mantener a la par que la aplicación bajo pruebas evoluciona.  
 
 * Contras
 
