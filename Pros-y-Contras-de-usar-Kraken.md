@@ -5,6 +5,7 @@
 3. Permite validar un sistema como un todo, mezclando las funcionalidades de forma que permite el reuso de código en las descripciones de los diferentes escenarios 
 4. Su curva de aprendizaje es corta teniendo conocimientos previos en lenguajes como javascript y conocimientos sobre selectores css y lectura del DOM  
 5. La documentación que se realiza en el proceso BDD es una documentación en constante evolución y se desarrolla; un excelente insumo para conocer la aplicación 
+6. Permite un buen manejo en los tiempos de espera de carga para el renderizado de los elementos HTML, lo cual facilita implementar escenarios diversos y/o inestables 
 
 * Contras
 
