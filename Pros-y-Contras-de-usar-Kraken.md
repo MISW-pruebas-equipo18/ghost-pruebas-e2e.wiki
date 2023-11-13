@@ -4,6 +4,7 @@
 2. Kraken permite cumplir los patrones de implementación de pruebas de extremo a extremo: Given – When – Then y page object de forma rápida e intuitiva 
 3. Permite validar un sistema como un todo, mezclando las funcionalidades de forma que permite el reuso de código en las descripciones de los diferentes escenarios 
 4. Su curva de aprendizaje es corta teniendo conocimientos previos en lenguajes como javascript y conocimientos sobre selectores css y lectura del DOM  
+5. La documentación que se realiza en el proceso BDD es una documentación en constante evolución y se desarrolla; un excelente insumo para conocer la aplicación 
 
 * Contras
 
