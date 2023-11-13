@@ -6,9 +6,9 @@
 4. Su curva de aprendizaje es corta teniendo conocimientos previos en lenguajes como javascript y conocimientos sobre selectores css y lectura del DOM  
 5. La documentación que se realiza en el proceso BDD es una documentación en constante evolución y se desarrolla; un excelente insumo para conocer la aplicación 
 6. Permite un buen manejo en los tiempos de espera de carga para el renderizado de los elementos HTML, lo cual facilita implementar escenarios diversos y/o inestables 
+5. Kraken elabora reportes detalles con el paso a paso de la ejecución de los escenarios de pruebas 
 
 * Contras
 
 1. Tiene dependencias en a pesar de ser un proceso sencillo en su instalación presenta problemas al ejecutar. Lo que dificulta tener un arranque en el momento de implementar la solución 
 2. Hay poca documentación que dificultad resolver dudas rápidamente
-  
