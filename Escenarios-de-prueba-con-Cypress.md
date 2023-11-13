@@ -37,7 +37,7 @@ Listado de escenarios realizados con Cypress
 | Característica​ | Publicar, Editar, y Borrar un Post |
 |---|---|
 | Escenario | Publicar, Editar, y Borrar un Post |
-|  | Como usuario, quiero publicar un nuevo Post, editarlo para introducir cambios, y luego borrarlo. Al eliminarlo, espero que el Post ya no exista en el sistema y que se refleje en el listado de Posts. |
+|  | Como usuario, quiero publicar un nuevo Post, editarlo para introducir cambios, y luego borrarlo. Al eliminarlo, espero que el Post ya no exista en el sistema y que no se refleje en el listado de Posts. |
 
 ### escenario 3
 
