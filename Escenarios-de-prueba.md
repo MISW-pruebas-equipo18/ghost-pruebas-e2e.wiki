@@ -23,7 +23,7 @@
 
 ## Escenarios
 
-Listado de escenarios realizados con Cypress
+Listado de escenarios realizados con Cypress y Kraken
 
 ### escenario 1
 
