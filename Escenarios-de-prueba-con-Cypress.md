@@ -48,10 +48,10 @@ Listado de escenarios realizados con Cypress
 
 ### escenario 4
 
-| Característica​ | Listar Posts |
+| Característica​ | Despublicar Post |
 |---|---|
-| Escenario | Verificar el Listado de Posts Inicial |
-|  | Como usuario, quiero verificar el listado de Posts inicial para asegurarme de que no haya cambios. Después, planeo crear un nuevo Post y comprobar que el listado se actualice correctamente. Al borrar un Post, espero que el listado se ajuste en consecuencia, confirmando que la eliminación fue exitosa. |
+| Escenario | Crear, publicar y despublicar un Post |
+|  | Como usuario staff, quiero realizar la despublicación de un post y verificar que este ya no aparezca publico para retirar contenido no relevante. |
 
 ### escenario 5
 
