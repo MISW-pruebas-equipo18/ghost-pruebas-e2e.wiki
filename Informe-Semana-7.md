@@ -44,6 +44,28 @@ Los escenarios que implementan esta estrategia se encuentran en el archivo: apri
 
 Estos datos son consultados de forma aleatoria por el escenario automatizada un máximo de de tres veces, donde se verifica que el proceso de login se exitoso.
 
+## Pruebas realizadas con Cypress
 
+Para el caso de la ejecución de escenarios de prueba en Cypress se aplicaron las estrategias de generación de datos correspondientes a pool de datos a-priori y escenarios de prebas ejecutados a partir de datos aleatorios, para lo cual en la carpeta fixtures se crearon archivos JSON que contienen los distintos arreglos de datos usados durante las pruebas, a continuación se evidencia la carpeta.
 
+![image](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e/assets/142758558/b0dd45fa-88b1-4498-b6f3-d58df0f9ff76)
 
+Luego de tener la base de la información procedimos a crear un nuevo apartado para las pruebas de la semana VII, lo anterior con el objetivo de mantener la estructura e información de las anteriores semanas, sin embargo, los escenarios de la semana VI fueron la base de las pruebas actuales, tomando su estructura y usandola en un iterador forEach, para cada prueba se creo un atributo id que corresponde al titulo del escenario contenido en la estrutuca "it"  de cypress
+
+![image](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e/assets/142758558/d7fb8ac7-49f4-45ab-99c3-461af0b767ea)
+
+Es necesario tener en cuenta que para mantener una estructura adecuada durante las pruebas se separaron en "it" algunos pasos con el fin de que el código fuera mucho mas sencillo de modificar en caso de ajustes y bugs, aunque este fue un comentario a corregir en las semanas pasadas, se trató de minimizar su uso como en el ejemplo a continuación, en el cual dejamos la información como estaba al principio luego de iterar sobre los datos a priori.
+
+![image](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e/assets/142758558/872499d5-58fe-4296-825c-54c0f4fe3955)
+
+Teniendo en cuenta la descripción de la semana 7 del archivo [README.MD](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e#readme) se ejecutaron los escenarios según las estrategias descritas anteriormente presentando los siguientes resultados:
+
+51 escenarios ejecutados, de los cuales 35 fueron satisfactorios y 16 fueron negativos.
+
+![image](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e/assets/142758558/de8c97bd-e594-4622-8c1b-b24157864227)
+
+Adicionalmente, es de aclarar que los escenarios positivos fueron aquellos donde se identificó que aunque pudieran tener datos vacios, aleatorios o extensos son posibles en Ghost y su assert o should se cumple, mientras que los escenarios negativos el assert o should no se cumple.
+
+![image](https://github.com/MISW-pruebas-equipo18/ghost-pruebas-e2e/assets/142758558/6311cb6d-a836-4540-a250-e6b0dac74e66)
+
+Tal como se mencionó anteriormente, los escenarios, su descripción, la estrategia y las herramientas utiizadas se encuentran descritas en el documento [EscenariosDatosAleatorios.xlsx](https://uniandes.sharepoint.com/:x:/s/PruebasAutomatizadas220/EWG23SiQztFIq1-w4N7MiH0BHNvcpehwNgkwgyB4IKyJzw?e=xFbaEj)
