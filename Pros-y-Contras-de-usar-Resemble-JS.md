@@ -20,4 +20,3 @@
     
 3.  **Limitaciones en la precisión:** La precisión de la comparación depende de la calidad de las imágenes y la naturaleza de las diferencias. Algunas diferencias sutiles pueden pasar desapercibidas.
     
-4.  **Falta de actualizaciones recientes:** A fecha de mi última actualización en enero de 2022, Resemble.js podría no haber recibido actualizaciones recientes, lo que podría afectar su compatibilidad con las últimas tecnologías y estándares web.
