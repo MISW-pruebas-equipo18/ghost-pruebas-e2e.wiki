@@ -10,7 +10,7 @@
 | N/A | N/A | N/A |
 | N/A | N/A | N/A|
 |NA | NA|NA |
-|NA | NA|NA |
+|Usar Kraken | No tiene mayor comunidad y documentación | Aprender sobre Cucumber |
 ***
 ### Análisis ADD
  - **Ever Martinez**
@@ -23,7 +23,7 @@
 | NA| NA | NA |
 | NA | NA | NA |
 | NA | NA | NA|
-| NA | NA | NA|
+| Usar herramientas de testing para Mobile | Me ayuda a aplicar una estrategia de testing donde trabajo | Documentarme sobre Appium|
 ***
 ### Análisis KEEP
 
@@ -37,7 +37,7 @@
 | NA  | NA  |NA |
 | NA | NA |NA
 | NA| NA|NA  |
-| NA | NA | NA|
+| Aprender de varias herramientas de testing | Aprendo diversas formas de solucionar problemas | Revisar herramientas open source de documentación extensa y amplia comunidad como Cucumber|
 ***
 ### Análisis IMPROVE
  - **Ever Martinez**
@@ -50,4 +50,4 @@
 | NA | NA | NA |
 | NA | NA | NA |
 | NA | NA | NA |
-| NA | NA | NA |
+| Implementar herramientas de regresión visual | En la ultima iteración hizo falta aplicar mas pruebas | Revisar la herramienta Resemblejs |
