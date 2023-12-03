@@ -1,3 +1,7 @@
+## Vídeo de presentación de la estrategia de pruebas de la semana 8
+
+https://youtu.be/9sOuU8GzNl0
+
 ## Análisis de los pros/contras de las herramientas usadas
 ### Kraken 
 
