@@ -6,7 +6,8 @@
 5. [Pros y Contras de usar Cypress](Pros-y-Contras-de-usar-Cypress)
 6. [Informe de la semana 6](Informe-semana-VI)
 7. [Informe de la semana 7](Informe-Semana-7)  
-8. [Informe de la semana 8](Informe-Semana-8)
+8. [Informe de la semana 8](Informe-Semana-8) 
+9. [Retrospectiva](Retrospectiva)
 
 ## Integrantes 
 
