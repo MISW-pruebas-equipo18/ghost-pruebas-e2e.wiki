@@ -50,3 +50,11 @@
 * Algunos casos fallan por tiempos de respuesta ya sea de la máquina o de la red, lo que generaría datos de prueba inválidos si tenemos en cuenta que se ejecuten gran cantidad de escenarios en un mismo lote en un periodo de tiempo largo, significaría que se debe volver a correr para asegurar su funcionamiento. 
 
 * Haría falta una extensión record and replay, que permita a partir de una ejecución inicial crear el código del escenario de pruebas y a partir de allí poder realizar modificaciones para adecuar la prueba a nuestras necesidades, si bien existen herramientas record and replay, sería bueno disfrutar de toda la potencia de Cypress con esta nueva característica. 
+
+### Resemble 
+
+
+**Pros** 
+
+
+**Contras** 
