@@ -7,10 +7,10 @@
  
 |¿Qué debo dejar de hacer? (DROP)|¿Por qué quiero dejar de hacerlo?|¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?|
 |:----|:----|:----|
+|NA | NA | NA |
 | Suponer que los compañeros no tienen problemas para desarrollar su parte del trabajo | A último momento no se tiene el avance esperado y afecta las calificaciones | Preguntar periodicamente si los temas estan claros y si hay alguna dificultad para avanzar, en dado caso, apoyar orientando y complementando las tareas asignadas al compañero |
 | Realizar pruebas sin haber definido un flujo de trabajo de control de versión de código | Resulta complejo coordinar la combinación de cambios en una sola rama principal | Implementar el uso de algún flujo de trabajo como GitFlow |
 | N/A | N/A | N/A|
-|NA | NA|NA |
 |Usar Kraken | No tiene mayor comunidad y documentación | Aprender sobre Cucumber |
 ***
 ### Análisis ADD
@@ -21,9 +21,9 @@
 
 |¿Qué debo empezar hacer? (ADD)|¿Por qué debo empezar hacer esto?|¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?|
 |:----|:----|:----|
+| NA | NA | NA |
 | Tener claros los criterios de aceptación de las entregas para distribuir mejor las actividades en el grupo | En las entregas nos concentramos en algunos criterios de aceptación dejando otro de lado que aportar a la calificación | Hacer una distribución de tareas que abarque todos los criterios de aceptación, asimismo, hacer seguimiento |
 | Verificar los criterios de aceptación de las tareas que me corresponden antes de iniciar su desarrollo | Puedo dejar de lado algunos criterios que influyen en la evaluación de la actividad | Verificar los criterios de aceptación antes de desarrollar la tarea |
-| NA | NA | NA |
 | NA | NA | NA|
 | Usar herramientas de testing para Mobile | Me ayuda a aplicar una estrategia de testing donde trabajo | Documentarme sobre Appium|
 ***
@@ -36,8 +36,8 @@
 
 |¿Qué debo seguir haciendo? (KEEP)|¿Por qué quiero seguir haciéndolo?|¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?|
 |:----|:----|:----|
+| NA | NA | NA |
 | Generar lineas bases para que los demás compañeros puedan avanzar en sus actividades | Ayuda al desarrollo de las actividades a modo de guia para continuar sin inconvenientes  | Iniciar el desarrollo de las actividades de manera temprana en la semana, de tal manera que cuando mis compañeros inicien actividades ya encuentren un punto de partida |
-| NA | NA |NA
 | NA| NA|NA  |
 | Aprender de varias herramientas de testing | Aprendo diversas formas de solucionar problemas | Revisar herramientas open source de documentación extensa y amplia comunidad como Cucumber|
 ***
@@ -49,7 +49,7 @@
  
 |¿Qué debo hacer mejor? (IMPROVE)|¿Por qué debo hacer más de esto?|¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
 |:----|:----|:----|
-| Usar patrones de desarrollo e implementación | Una vez adelantada cierta actividad, identifico la existencia de un patrón que ahorra mucho trabajo | Verificar patrones existentes para la API, herramienta o tecnologia a utilizar antes de iniciar el desarrollo de actividades |
 | NA | NA | NA |
+| Usar patrones de desarrollo e implementación | Una vez adelantada cierta actividad, identifico la existencia de un patrón que ahorra mucho trabajo | Verificar patrones existentes para la API, herramienta o tecnologia a utilizar antes de iniciar el desarrollo de actividades |
 | NA | NA | NA |
 | Implementar herramientas de regresión visual | En la ultima iteración hizo falta aplicar mas pruebas | Revisar la herramienta Resemblejs |
