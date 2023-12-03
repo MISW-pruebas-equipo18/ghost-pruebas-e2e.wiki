@@ -6,8 +6,7 @@
 5. [Pros y Contras de usar Cypress](Pros-y-Contras-de-usar-Cypress)
 6. [Informe de la semana 6](Informe-semana-VI)
 7. [Informe de la semana 7](Informe-Semana-7)  
-8. [Pros y contras de usar Resemble JS](Pros-y-Contras-de-usar-Resemble-JS)
-9. [Retrospectiva](Retrospectiva)
+8. [Informe Semana 8](Informe-Semana-8)
 
 ## Integrantes 
 
