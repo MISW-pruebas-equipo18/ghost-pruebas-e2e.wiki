@@ -49,7 +49,7 @@
  
 |¿Qué debo hacer mejor? (IMPROVE)|¿Por qué debo hacer más de esto?|¿Qué acciones o compromisos me ayudarían a hacer más de esto?|
 |:----|:----|:----|
-| NA | NA | NA |
+| Practicar la escritura de casos de prueba en herramientas variadas de testing | Para interpretar de mejor manera las necesidades que un proyecto de pruebas puede tener  | Implementar proyectos de automatización en mis proyectos laborales y personales |
 | Usar patrones de desarrollo e implementación | Una vez adelantada cierta actividad, identifico la existencia de un patrón que ahorra mucho trabajo | Verificar patrones existentes para la API, herramienta o tecnologia a utilizar antes de iniciar el desarrollo de actividades |
 | Comunicar los problemas logísticos que se identifican personalmente y dentro del grupo de trabajo | Es importante para el desafee de las actividades | Seguir practicando la comunicación con los grupos de trabajo |
 | Implementar herramientas de regresión visual | En la ultima iteración hizo falta aplicar mas pruebas | Revisar la herramienta Resemblejs |
