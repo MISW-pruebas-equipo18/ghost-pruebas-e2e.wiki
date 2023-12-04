@@ -36,7 +36,7 @@
 
 |¿Qué debo seguir haciendo? (KEEP)|¿Por qué quiero seguir haciéndolo?|¿Qué acciones o compromisos me ayudarían a seguir haciéndolo?|
 |:----|:----|:----|
-| NA | NA | NA |
+| Crear espacios de conversión y dialogo con el equipo para conocer sus opiniones y análisis del trabajo realizado | Mejora el trabajo en equipo  | Pactar un espacio de trabajo semanal adecuado para reuniones con el equipo |
 | Generar lineas bases para que los demás compañeros puedan avanzar en sus actividades | Ayuda al desarrollo de las actividades a modo de guia para continuar sin inconvenientes  | Iniciar el desarrollo de las actividades de manera temprana en la semana, de tal manera que cuando mis compañeros inicien actividades ya encuentren un punto de partida |
 | Buscar diseñar estrategias para la realización del diseño antes de implementación | Porque en el mundo del software es igual importante diseñar bien a programar bien | Leer material constantemente y aplicar los conocimientos |
 | Aprender de varias herramientas de testing | Aprendo diversas formas de solucionar problemas | Revisar herramientas open source de documentación extensa y amplia comunidad como Cucumber|
