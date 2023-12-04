@@ -7,7 +7,7 @@
  
 |¿Qué debo dejar de hacer? (DROP)|¿Por qué quiero dejar de hacerlo?|¿Qué acciones o compromisos me ayudarían a dejar de hacerlo?|
 |:----|:----|:----|
-|NA | NA | NA |
+| Hacer un mejor balanceo de las cargas de trabajo ya que debido al volumen de trabajo se debe distribuir mejor las tareas en la semana  | Para no tener sobrecarga los fines de semana | Un cheklist de tareas diarias que se obtenga al iniciar la semana |
 | Suponer que los compañeros no tienen problemas para desarrollar su parte del trabajo | A último momento no se tiene el avance esperado y afecta las calificaciones | Preguntar periodicamente si los temas estan claros y si hay alguna dificultad para avanzar, en dado caso, apoyar orientando y complementando las tareas asignadas al compañero |
 | Realizar pruebas sin haber definido un flujo de trabajo de control de versión de código | Resulta complejo coordinar la combinación de cambios en una sola rama principal | Implementar el uso de algún flujo de trabajo como GitFlow |
 | No organizar mis actividades del curso en mi horario personal | Puede afectar a mis compañeros de equipo | Utilizar técnicas de organización |
