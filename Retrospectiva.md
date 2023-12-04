@@ -21,7 +21,7 @@
 
 |¿Qué debo empezar hacer? (ADD)|¿Por qué debo empezar hacer esto?|¿Qué acciones o compromisos me ayudarían a empezar a hacer esto?|
 |:----|:----|:----|
-| NA | NA | NA |
+| Profundizar más en lenguajes como javascript y CSS | Tengo falencias al implementar código bajo estas tecnologías | Cursos en plataformas de aprendizaje |
 | Tener claros los criterios de aceptación de las entregas para distribuir mejor las actividades en el grupo | En las entregas nos concentramos en algunos criterios de aceptación dejando otro de lado que aportar a la calificación | Hacer una distribución de tareas que abarque todos los criterios de aceptación, asimismo, hacer seguimiento |
 | Verificar los criterios de aceptación de las tareas que me corresponden antes de iniciar su desarrollo | Puedo dejar de lado algunos criterios que influyen en la evaluación de la actividad | Verificar los criterios de aceptación antes de desarrollar la tarea |
 | Aprender a utilizar diferentes frameworks para testing de aplicaciones | Es importante utilizar diferentes herramientas para conocer sus ventajas y desventajas | Seguir tutorial es del curso o por internet |
